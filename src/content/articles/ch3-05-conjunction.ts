@@ -87,7 +87,7 @@ export const article: ArticleNode = {
     questions: [
       {
         id: 'q1',
-        prompt: "I didn't go out ___ it was raining.",
+        prompt: "I didn't go out ___ it was raining.（雨が降っていたので、出かけませんでした）",
         choices: ['but', 'because', 'if', 'or'],
         answerIndex: 1,
         explanation: '「雨が降っていたので出かけなかった」。理由を表す because です。',

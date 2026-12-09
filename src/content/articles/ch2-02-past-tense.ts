@@ -44,7 +44,7 @@ export const article: ArticleNode = {
           ['ふつうは -ed をつける', 'open → opened, clean → cleaned'],
           ['e で終わる語は -d だけ', 'like → liked, bake → baked'],
           ['「子音字 + y」は y を i にかえて -ed', 'study → studied, try → tried'],
-          ['「アクセントのある短い母音（母音字1つ）+ 子音字1つ」で終わる語は最後の文字を重ねる', 'stop → stopped, plan → planned（open → opened, look → looked は重ねない）'],
+          ['「アクセントのある短い母音（母音字1つ）+ 子音字1つ」で終わる語は最後の文字を重ねる', 'stop → stopped, plan → planned（open → opened, look → looked, fix → fixed は重ねない）'],
         ],
       },
       {

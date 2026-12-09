@@ -82,10 +82,10 @@ export const article: ArticleNode = {
     questions: [
       {
         id: 'q1',
-        prompt: '___ is your birthday? — It\'s May 5.',
+        prompt: '___ does the shop open? — At nine.',
         choices: ['What', 'Where', 'When', 'Who'],
         answerIndex: 2,
-        explanation: '日付で答えているので「いつ」の When です。',
+        explanation: '時刻で答えているので「いつ」の When です。（What なら What time の形にします）',
       },
       {
         id: 'q2',

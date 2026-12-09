@@ -42,7 +42,7 @@ export const article: ArticleNode = {
         rows: [
           ['ふつうは -ing をつける', 'bake → baking, eat → eating'],
           ['e で終わる語は e をとって -ing', 'make → making, come → coming（see → seeing のように ee で終わる語はそのまま）'],
-          ['「アクセントのある短い母音（母音字1つ）+ 子音字1つ」で終わる語は最後の文字を重ねる', 'run → running, sit → sitting（visit → visiting, open → opening, look → looking は重ねない）'],
+          ['「アクセントのある短い母音（母音字1つ）+ 子音字1つ」で終わる語は最後の文字を重ねる', 'run → running, sit → sitting（visit → visiting, open → opening, look → looking, fix → fixing は重ねない）'],
           ['ie で終わる語は ie を y にかえて -ing', 'lie → lying, die → dying'],
         ],
       },

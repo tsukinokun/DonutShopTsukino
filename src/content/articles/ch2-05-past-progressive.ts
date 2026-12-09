@@ -92,7 +92,7 @@ export const article: ArticleNode = {
       {
         id: 'q2',
         prompt: '「彼女は（そのとき）本を読んでいました」として正しいのは？',
-        choices: ['She is reading a book.', 'She was read a book.', 'She was reading a book.', 'She were reading a book.'],
+        choices: ['She is reading a book.', 'She was reads a book.', 'She was reading a book.', 'She were reading a book.'],
         answerIndex: 2,
         explanation: 'She には was。動詞は -ing 形の reading です。',
       },
