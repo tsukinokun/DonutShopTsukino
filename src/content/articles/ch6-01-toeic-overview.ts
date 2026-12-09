@@ -65,7 +65,7 @@ export const article: ArticleNode = {
       { type: 'example', en: 'Please turn off your mobile phone before the test begins.', ja: '試験開始前に携帯電話の電源を切ってください。', speakable: true, speaker: 'tsukino' },
     ],
     quiz: [
-      { type: 'text', text: 'それでは確認テストです。全問正解で金、半分以上で銀、1問正解で銅のドーナツがもらえます。' },
+      { type: 'text', text: 'それでは確認テストです。全問正解で金、半分以上で銀、1問以上正解で銅のドーナツがもらえます。' },
     ],
     summary: [
       {

@@ -57,7 +57,7 @@ export const article: ArticleNode = {
       { type: 'example', en: 'We are pleased to announce / that our sales / increased by 20 percent.', ja: '発表できてうれしい / 売上が / 20パーセント増えたことを。', speakable: true, speaker: 'tsukino' },
     ],
     quiz: [
-      { type: 'text', text: 'それでは確認テストです。全問正解で金、半分以上で銀、1問正解で銅のドーナツがもらえます。' },
+      { type: 'text', text: 'それでは確認テストです。全問正解で金、半分以上で銀、1問以上正解で銅のドーナツがもらえます。' },
     ],
     summary: [
       {

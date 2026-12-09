@@ -53,11 +53,11 @@ export const article: ArticleNode = {
       { type: 'text', text: '本文 → 正解の言い換え例です。🔊 で発音が聞けます。' },
       { type: 'example', en: 'Coffee and snacks will be served. → Refreshments will be provided.', ja: 'コーヒーと軽食が出ます → 軽い飲食が用意されます。', speakable: true, speaker: 'tsukino' },
       { type: 'example', en: 'The copier is broken. → Some equipment is not working.', ja: 'コピー機が壊れた → 機器が動かない。', speakable: true, speaker: 'tsukino' },
-      { type: 'example', en: 'Call me before Friday. → Contact the speaker by the end of the week.', ja: '金曜までに電話して → 週末までに話し手に連絡する。', speakable: true, speaker: 'tsukino' },
+      { type: 'example', en: 'Call me by Friday. → Contact the speaker by the end of the week.', ja: '金曜までに電話して → 週の終わりまでに話し手に連絡する。', speakable: true, speaker: 'tsukino' },
       { type: 'example', en: 'We are hiring three new engineers. → The company is expanding its staff.', ja: '技術者を3人雇う → 会社は人員を増やしている。', speakable: true, speaker: 'tsukino' },
     ],
     quiz: [
-      { type: 'text', text: 'それでは確認テストです。全問正解で金、半分以上で銀、1問正解で銅のドーナツがもらえます。' },
+      { type: 'text', text: 'それでは確認テストです。全問正解で金、半分以上で銀、1問以上正解で銅のドーナツがもらえます。' },
     ],
     summary: [
       {

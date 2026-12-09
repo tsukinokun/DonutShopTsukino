@@ -63,7 +63,7 @@ export const article: ArticleNode = {
       { type: 'example', en: 'We are running low on office supplies.', ja: '事務用品が少なくなってきています。', speakable: true, speaker: 'tsukino' },
     ],
     quiz: [
-      { type: 'text', text: 'それでは確認テストです。全問正解で金、半分以上で銀、1問正解で銅のドーナツがもらえます。' },
+      { type: 'text', text: 'それでは確認テストです。全問正解で金、半分以上で銀、1問以上正解で銅のドーナツがもらえます。' },
     ],
     summary: [
       {

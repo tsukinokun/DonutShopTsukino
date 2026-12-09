@@ -58,7 +58,7 @@ export const article: ArticleNode = {
       { type: 'example', en: 'I was surprised at the long line.', ja: '私は長い行列に驚きました。', speakable: true, speaker: 'tsukino' },
     ],
     quiz: [
-      { type: 'text', text: 'それでは確認テストです。全問正解で金、半分以上で銀、1問正解で銅のドーナツがもらえます。' },
+      { type: 'text', text: 'それでは確認テストです。全問正解で金、半分以上で銀、1問以上正解で銅のドーナツがもらえます。' },
     ],
     summary: [
       {

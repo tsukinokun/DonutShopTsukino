@@ -65,7 +65,7 @@ export const article: ArticleNode = {
       { type: 'example', en: 'Monday is the busiest day of the week.', ja: '月曜日は1週間でいちばん忙しい日です。', speakable: true, speaker: 'tsukino' },
     ],
     quiz: [
-      { type: 'text', text: 'それでは確認テストです。全問正解で金、半分以上で銀、1問正解で銅のドーナツがもらえます。' },
+      { type: 'text', text: 'それでは確認テストです。全問正解で金、半分以上で銀、1問以上正解で銅のドーナツがもらえます。' },
     ],
     summary: [
       {

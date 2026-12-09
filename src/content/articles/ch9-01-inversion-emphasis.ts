@@ -20,7 +20,7 @@ export const article: ArticleNode = {
       },
     ],
     concept: [
-      { type: 'heading', text: '否定の言葉が前に出る倒置', level: 2 },
+      { type: 'heading', text: '否定・制限の言葉が前に出る倒置', level: 2 },
       {
         type: 'table',
         headers: ['文頭の言葉', '形', '例'],
@@ -54,7 +54,7 @@ export const article: ArticleNode = {
       { type: 'example', en: 'It was the design team that suggested the new logo.', ja: '新しいロゴを提案したのはデザインチームだった。', speakable: true, speaker: 'tsukino' },
     ],
     quiz: [
-      { type: 'text', text: 'それでは確認テストです。全問正解で金、半分以上で銀、1問正解で銅のドーナツがもらえます。' },
+      { type: 'text', text: 'それでは確認テストです。全問正解で金、半分以上で銀、1問以上正解で銅のドーナツがもらえます。' },
     ],
     summary: [
       {

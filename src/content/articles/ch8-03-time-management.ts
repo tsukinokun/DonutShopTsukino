@@ -15,7 +15,7 @@ export const article: ArticleNode = {
           { speakerId: 'student', text: '1問にこだわって、最後の20問を塗り絵にしてしまいました…。' },
           { speakerId: 'tsukino', text: '730点を目指すなら、全問を解く必要はありません。難しい問題を「捨てる」と決めておくのも作戦です。' },
           { speakerId: 'student', text: '捨てちゃっていいんですか？' },
-          { speakerId: 'tsukino', text: 'はい。1問の重さはどれも同じ。解ける問題に時間を回すほうが点は伸びますよ。' },
+          { speakerId: 'tsukino', text: 'はい。1問の重さは基本的にどれも同じと考えてよい。解ける問題に時間を回すほうが点は伸びますよ。' },
         ],
       },
     ],
@@ -53,13 +53,13 @@ export const article: ArticleNode = {
       { type: 'example', en: 'Time management is the key to a higher score.', ja: '時間管理が高得点のかぎです。', speakable: true, speaker: 'tsukino' },
     ],
     quiz: [
-      { type: 'text', text: 'それでは確認テストです。全問正解で金、半分以上で銀、1問正解で銅のドーナツがもらえます。' },
+      { type: 'text', text: 'それでは確認テストです。全問正解で金、半分以上で銀、1問以上正解で銅のドーナツがもらえます。' },
     ],
     summary: [
       {
         type: 'summary',
         items: [
-          '1問の重さはどれも同じ。解ける問題に時間を回す。',
+          '1問の重さは基本的にどれも同じと考えてよい。解ける問題に時間を回す。',
           'Part 5 は20秒ルール。分からなければマークして次へ。',
           'Part 7 はシングル（1つの文書）から先に解く。',
           '分からない問題は同じ記号に塗ると決めておく。',

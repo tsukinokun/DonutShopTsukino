@@ -56,7 +56,7 @@ export const article: ArticleNode = {
       { type: 'example', en: 'Thank you for calling. Please leave a message after the tone.', ja: 'お電話ありがとうございます。発信音のあとにメッセージをどうぞ。（Part 4）', speakable: true, speaker: 'tsukino' },
     ],
     quiz: [
-      { type: 'text', text: 'それでは確認テストです。全問正解で金、半分以上で銀、1問正解で銅のドーナツがもらえます。' },
+      { type: 'text', text: 'それでは確認テストです。全問正解で金、半分以上で銀、1問以上正解で銅のドーナツがもらえます。' },
     ],
     summary: [
       {

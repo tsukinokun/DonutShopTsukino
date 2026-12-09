@@ -57,7 +57,7 @@ export const article: ArticleNode = {
       { type: 'example', en: 'She answered the phone, smiling at the customer.', ja: 'お客様にほほえみながら、彼女は電話に出た。', speakable: true, speaker: 'tsukino' },
     ],
     quiz: [
-      { type: 'text', text: 'それでは確認テストです。全問正解で金、半分以上で銀、1問正解で銅のドーナツがもらえます。' },
+      { type: 'text', text: 'それでは確認テストです。全問正解で金、半分以上で銀、1問以上正解で銅のドーナツがもらえます。' },
     ],
     summary: [
       {

@@ -35,7 +35,7 @@ export const article: ArticleNode = {
         rows: [
           ['10問', '730点レベルの Part 5 は合格。第9章へ進もう'],
           ['7〜9問', 'あと少し。間違えた問題の章を見直そう'],
-          ['6問以下', '第5章・第6章をもう一度おさらいしよう'],
+          ['6問以下', '第4章〜第6章をもう一度おさらいしよう'],
         ],
       },
     ],
@@ -104,10 +104,10 @@ export const article: ArticleNode = {
       },
       {
         id: 'q7',
-        prompt: 'If we had ordered earlier, we ___ the parts on time.',
+        prompt: 'If we had ordered earlier, we ___ the parts on time last month.',
         choices: ['will receive', 'would receive', 'would have received', 'had received'],
         answerIndex: 2,
-        explanation: 'if の中が had ordered なので仮定法過去完了。would have received。（第5章）',
+        explanation: 'if の中が had ordered なので仮定法過去完了。would have received。（第5章 仮定法過去完了）',
       },
       {
         id: 'q8',
@@ -121,7 +121,7 @@ export const article: ArticleNode = {
         prompt: '___ the heavy rain, the outdoor concert was held as planned.',
         choices: ['Although', 'Despite', 'Because', 'However'],
         answerIndex: 1,
-        explanation: 'the heavy rain は名詞なので前置詞 Despite（〜にもかかわらず）。Although は接続詞なので S + V が必要。',
+        explanation: 'the heavy rain は名詞なので前置詞 Despite（〜にもかかわらず）。Although は接続詞なので S + V が必要。（第9章でも学ぶ）',
       },
       {
         id: 'q10',

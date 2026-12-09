@@ -60,7 +60,7 @@ export const article: ArticleNode = {
       { type: 'example', en: 'The new software has streamlined our ordering process.', ja: '新しいソフトで注文の流れが効率化した。', speakable: true, speaker: 'tsukino' },
     ],
     quiz: [
-      { type: 'text', text: 'それでは確認テストです。全問正解で金、半分以上で銀、1問正解で銅のドーナツがもらえます。' },
+      { type: 'text', text: 'それでは確認テストです。全問正解で金、半分以上で銀、1問以上正解で銅のドーナツがもらえます。' },
     ],
     summary: [
       {

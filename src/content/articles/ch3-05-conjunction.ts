@@ -69,7 +69,7 @@ export const article: ArticleNode = {
       { type: 'example', en: 'It was late, so we went home.', ja: '遅かったので、私たちは家に帰りました。', speakable: true, speaker: 'tsukino' },
     ],
     quiz: [
-      { type: 'text', text: 'それでは確認テストです。全問正解で金、半分以上で銀、1問正解で銅のドーナツがもらえます。' },
+      { type: 'text', text: 'それでは確認テストです。全問正解で金、半分以上で銀、1問以上正解で銅のドーナツがもらえます。' },
     ],
     summary: [
       {

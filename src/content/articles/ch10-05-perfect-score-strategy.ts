@@ -26,7 +26,7 @@ export const article: ArticleNode = {
         rows: [
           ['Part 5', '7〜8分', '1問平均15秒。品詞問題は5秒で'],
           ['Part 6', '7〜8分', '文挿入も前後2文で即決'],
-          ['Part 7', '50〜55分', 'すべての設問の根拠を本文で確かめる'],
+          ['Part 7', '50〜53分', 'すべての設問の根拠を本文で確かめる'],
           ['見直し', '5分前後', 'マークずれと、迷った問題の確認'],
         ],
       },
@@ -53,7 +53,7 @@ export const article: ArticleNode = {
       { type: 'example', en: 'Practice under real test conditions at least once a week.', ja: '少なくとも週に1回は、本番と同じ条件で練習しよう。', speakable: true, speaker: 'tsukino' },
     ],
     quiz: [
-      { type: 'text', text: 'それでは確認テストです。全問正解で金、半分以上で銀、1問正解で銅のドーナツがもらえます。' },
+      { type: 'text', text: 'それでは確認テストです。全問正解で金、半分以上で銀、1問以上正解で銅のドーナツがもらえます。' },
     ],
     summary: [
       {

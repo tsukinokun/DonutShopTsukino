@@ -56,7 +56,7 @@ export const article: ArticleNode = {
       { type: 'example', en: 'Applicants should have at least three years of experience.', ja: '応募者は3年以上の経験が必要です。', speakable: true, speaker: 'tsukino' },
     ],
     quiz: [
-      { type: 'text', text: 'それでは確認テストです。全問正解で金、半分以上で銀、1問正解で銅のドーナツがもらえます。' },
+      { type: 'text', text: 'それでは確認テストです。全問正解で金、半分以上で銀、1問以上正解で銅のドーナツがもらえます。' },
     ],
     summary: [
       {

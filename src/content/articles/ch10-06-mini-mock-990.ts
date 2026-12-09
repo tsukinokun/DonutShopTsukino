@@ -80,7 +80,7 @@ export const article: ArticleNode = {
         prompt: '___ its small size, the café attracts customers from all over the city.',
         choices: ['Although', 'Despite', 'Even though', 'Nevertheless'],
         answerIndex: 1,
-        explanation: 'うしろは名詞句 its small size なので前置詞 Despite。（第9章 つなぎ言葉）',
+        explanation: 'うしろは名詞句 its small size なので前置詞 Despite。（第9章 although / despite / however）',
       },
       {
         id: 'q4',
@@ -120,7 +120,7 @@ export const article: ArticleNode = {
       {
         id: 'q9',
         prompt: 'The board ___ a comprehensive review of the company\'s safety procedures.',
-        choices: ['took', 'gave', 'conducted', 'set'],
+        choices: ['took', 'raised', 'conducted', 'set'],
         answerIndex: 2,
         explanation: 'conduct a review（見直しを行う）。conduct a survey と同じ組み合わせです。（第9章 コロケーション）',
       },
@@ -129,7 +129,7 @@ export const article: ArticleNode = {
         prompt: 'We were given very little ___ about the changes to the schedule.',
         choices: ['information', 'informations', 'notices', 'details'],
         answerIndex: 0,
-        explanation: 'little は数えられない名詞と組む。数えられない information が正解。notices / details は複数形なので few と組みます。（第10章）',
+        explanation: 'little は数えられない名詞と組む。数えられない information が正解。notices / details は複数形なので few と組みます。（第10章 可算・不可算）',
       },
     ],
   },

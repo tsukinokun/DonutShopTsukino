@@ -29,7 +29,7 @@ export const article: ArticleNode = {
         type: 'table',
         headers: ['文書A', '文書B', '分かること'],
         rows: [
-          ['メール「青い部屋を予約したい」', '料金表「青い部屋：$200」', 'いくら払うか'],
+          ['メール「ブルールームを予約したい」', '料金表「ブルールーム：$200」', 'いくら払うか'],
           ['広告「10個以上で割引」', '注文書「12個注文」', '割引が使えるか'],
           ['予定表「木曜は田中さんが担当」', 'メール「木曜に来てほしい」', '誰が対応するか'],
         ],
@@ -57,7 +57,7 @@ export const article: ArticleNode = {
       { type: 'example', en: 'Please refer to the attached schedule for details.', ja: '詳細は添付の予定表をご参照ください。', speakable: true, speaker: 'tsukino' },
     ],
     quiz: [
-      { type: 'text', text: 'それでは確認テストです。全問正解で金、半分以上で銀、1問正解で銅のドーナツがもらえます。' },
+      { type: 'text', text: 'それでは確認テストです。全問正解で金、半分以上で銀、1問以上正解で銅のドーナツがもらえます。' },
     ],
     summary: [
       {

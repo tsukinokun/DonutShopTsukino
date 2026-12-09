@@ -65,7 +65,7 @@ export const article: ArticleNode = {
       { type: 'example', en: 'Does he work here? — Yes, he does.', ja: '彼はここで働いていますか。— はい、働いています。', speakable: true, speaker: 'tsukino' },
     ],
     quiz: [
-      { type: 'text', text: 'それでは確認テストです。全問正解で金、半分以上で銀、1問正解で銅のドーナツがもらえます。' },
+      { type: 'text', text: 'それでは確認テストです。全問正解で金、半分以上で銀、1問以上正解で銅のドーナツがもらえます。' },
     ],
     summary: [
       {

@@ -53,7 +53,7 @@ export const article: ArticleNode = {
       { type: 'example', en: 'By the time you read this email, I will have left the office.', ja: 'このメールを読むころには、私は会社を出ているでしょう。', speakable: true, speaker: 'tsukino' },
     ],
     quiz: [
-      { type: 'text', text: 'それでは確認テストです。全問正解で金、半分以上で銀、1問正解で銅のドーナツがもらえます。' },
+      { type: 'text', text: 'それでは確認テストです。全問正解で金、半分以上で銀、1問以上正解で銅のドーナツがもらえます。' },
     ],
     summary: [
       {

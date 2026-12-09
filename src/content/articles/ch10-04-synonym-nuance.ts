@@ -59,7 +59,7 @@ export const article: ArticleNode = {
       { type: 'example', en: 'Hybrid cars are more economical to drive.', ja: 'ハイブリッド車は運転するのに経済的（節約になる）だ。', speakable: true, speaker: 'tsukino' },
     ],
     quiz: [
-      { type: 'text', text: 'それでは確認テストです。全問正解で金、半分以上で銀、1問正解で銅のドーナツがもらえます。' },
+      { type: 'text', text: 'それでは確認テストです。全問正解で金、半分以上で銀、1問以上正解で銅のドーナツがもらえます。' },
     ],
     summary: [
       {
