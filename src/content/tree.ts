@@ -58,6 +58,12 @@ import { article as aCollocations } from './articles/ch9-03-collocations';
 import { article as aMultiplePassages } from './articles/ch9-04-multiple-passages';
 import { article as aIndirectResponses } from './articles/ch9-05-indirect-responses';
 import { article as aAdvancedVocabulary } from './articles/ch9-06-advanced-vocabulary';
+import { article as aEllipsisSubstitution } from './articles/ch10-01-ellipsis-substitution';
+import { article as aAgreementCountability } from './articles/ch10-02-agreement-countability';
+import { article as aPhrasalVerbs } from './articles/ch10-03-phrasal-verbs';
+import { article as aSynonymNuance } from './articles/ch10-04-synonym-nuance';
+import { article as aPerfectScoreStrategy } from './articles/ch10-05-perfect-score-strategy';
+import { article as aMiniMock990 } from './articles/ch10-06-mini-mock-990';
 
 // 講座の章立て（初心者 → TOEIC 990点）。
 // 章（category）の中に記事（article）を並べる。記事は1ファイル1記事で articles/ に置く。
@@ -204,14 +210,13 @@ export const contentTree: CategoryNode[] = [
     title: '990点の頂へ',
     level: 'TOEIC 860〜990',
     description: '1問も落とさないための細かな文法と語感、満点を取り切る時間の使い方を身につけます。',
-    children: [],
-    upcomingTopics: [
-      '省略・代用',
-      '数の一致と可算・不可算',
-      '句動詞・イディオム',
-      '類義語のニュアンス',
-      '満点の時間戦略',
-      'ミニ模試990',
+    children: [
+      aEllipsisSubstitution,
+      aAgreementCountability,
+      aPhrasalVerbs,
+      aSynonymNuance,
+      aPerfectScoreStrategy,
+      aMiniMock990,
     ],
   },
 ];

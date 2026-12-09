@@ -284,6 +284,36 @@ export const rewards: RewardDef[] = [
     name: '上級語彙ドーナツ',
     description: '上級語彙の確認テストで手に入る、まあるいドーナツ。',
   },
+  {
+    id: 'reward-ellipsis-substitution',
+    name: '省略ドーナツ',
+    description: '省略・代用の確認テストで手に入る、まあるいドーナツ。',
+  },
+  {
+    id: 'reward-agreement-countability',
+    name: '数の一致ドーナツ',
+    description: '数の一致と可算・不可算の確認テストで手に入る、まあるいドーナツ。',
+  },
+  {
+    id: 'reward-phrasal-verbs',
+    name: '句動詞ドーナツ',
+    description: '句動詞・イディオムの確認テストで手に入る、まあるいドーナツ。',
+  },
+  {
+    id: 'reward-synonym-nuance',
+    name: 'ニュアンスドーナツ',
+    description: '類義語のニュアンスの確認テストで手に入る、まあるいドーナツ。',
+  },
+  {
+    id: 'reward-perfect-score-strategy',
+    name: '満点戦略ドーナツ',
+    description: '満点の時間戦略の確認テストで手に入る、まあるいドーナツ。',
+  },
+  {
+    id: 'reward-mini-mock-990',
+    name: '990点ドーナツ',
+    description: '講座の最終試験で手に入る、いちばん特別なドーナツ。',
+  },
 ];
 
 export function getReward(id: string): RewardDef | undefined {

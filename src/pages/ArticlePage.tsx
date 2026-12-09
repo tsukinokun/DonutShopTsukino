@@ -114,7 +114,7 @@ export const ArticlePage = () => {
         ) : (
           <Link className="article-pager__link article-pager__link--next" to="/">
             <span className="article-pager__dir">講座一覧へ ▶</span>
-            公開中の記事はここまでです
+            全10章を修了しました。おつかれさまでした！
           </Link>
         )}
       </nav>
