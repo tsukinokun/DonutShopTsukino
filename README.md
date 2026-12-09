@@ -1,75 +1,33 @@
-# React + TypeScript + Vite
+# DonutShopTsukino
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+React + TypeScript + Vite で作った静的サイトです。GitHub Pages で公開しています。
 
-Currently, two official plugins are available:
+公開URL: https://tsukinokun.github.io/DonutShopTsukino/
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## 開発
 
-## React Compiler
+Node.js のバージョンは `.nvmrc` に書いてあります（22）。
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
-
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
-
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-
+```bash
+npm ci        # 依存関係をインストール
+npm run dev   # 開発サーバー（http://localhost:5173）
+npm run lint  # ESLint
+npm run build # 型チェックと本番ビルド（dist/）
 ```
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
+Windows では `open.bat` で VS Code と開発サーバーをまとめて起動できます。
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
+## CI / デプロイ
 
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+`.github/workflows/deploy.yml` で GitHub Actions を動かしています。
 
-```
+| きっかけ | 実行される処理 |
+| --- | --- |
+| main 向けの Pull Request | lint とビルドのチェックのみ |
+| main への push | lint、ビルド、GitHub Pages へのデプロイ |
+| Actions 画面からの手動実行 | main への push と同じ |
+
+手動のデプロイ作業は不要です。main にマージすれば自動で公開されます。
+GitHub の Settings → Pages → Source は「GitHub Actions」にしておいてください。
+
+依存パッケージと Actions の更新は Dependabot が毎週 PR を作ります。
