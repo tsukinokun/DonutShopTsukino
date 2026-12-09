@@ -254,6 +254,36 @@ export const rewards: RewardDef[] = [
     name: '730点ドーナツ',
     description: 'ミニ模試730の確認テストで手に入る、まあるいドーナツ。',
   },
+  {
+    id: 'reward-inversion-emphasis',
+    name: '倒置ドーナツ',
+    description: '倒置・強調構文の確認テストで手に入る、まあるいドーナツ。',
+  },
+  {
+    id: 'reward-connectors',
+    name: 'つなぎ言葉ドーナツ',
+    description: 'つなぎ言葉の確認テストで手に入る、まあるいドーナツ。',
+  },
+  {
+    id: 'reward-collocations',
+    name: 'コロケーションドーナツ',
+    description: 'コロケーションの確認テストで手に入る、まあるいドーナツ。',
+  },
+  {
+    id: 'reward-multiple-passages',
+    name: 'クロス問題ドーナツ',
+    description: 'Part7 複数文書問題の確認テストで手に入る、まあるいドーナツ。',
+  },
+  {
+    id: 'reward-indirect-responses',
+    name: '間接応答ドーナツ',
+    description: 'Part2 間接応答のワナの確認テストで手に入る、まあるいドーナツ。',
+  },
+  {
+    id: 'reward-advanced-vocabulary',
+    name: '上級語彙ドーナツ',
+    description: '上級語彙の確認テストで手に入る、まあるいドーナツ。',
+  },
 ];
 
 export function getReward(id: string): RewardDef | undefined {

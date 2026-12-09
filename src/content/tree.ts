@@ -52,6 +52,12 @@ import { article as aParaphrase } from './articles/ch8-01-paraphrase';
 import { article as aSpeedReading } from './articles/ch8-02-speed-reading';
 import { article as aTimeManagement } from './articles/ch8-03-time-management';
 import { article as aMiniMock730 } from './articles/ch8-04-mini-mock-730';
+import { article as aInversionEmphasis } from './articles/ch9-01-inversion-emphasis';
+import { article as aConnectors } from './articles/ch9-02-connectors';
+import { article as aCollocations } from './articles/ch9-03-collocations';
+import { article as aMultiplePassages } from './articles/ch9-04-multiple-passages';
+import { article as aIndirectResponses } from './articles/ch9-05-indirect-responses';
+import { article as aAdvancedVocabulary } from './articles/ch9-06-advanced-vocabulary';
 
 // 講座の章立て（初心者 → TOEIC 990点）。
 // 章（category）の中に記事（article）を並べる。記事は1ファイル1記事で articles/ に置く。
@@ -181,14 +187,13 @@ export const contentTree: CategoryNode[] = [
     title: '860点への応用',
     level: 'TOEIC 730〜860',
     description: '上級の文法・語彙と、ワナの多い問題への対策で、860点の壁を越えます。',
-    children: [],
-    upcomingTopics: [
-      '倒置・強調構文',
-      'although / despite / however の見分け',
-      'コロケーション',
-      'Part7 複数文書問題',
-      'Part2 間接応答のワナ',
-      '上級語彙',
+    children: [
+      aInversionEmphasis,
+      aConnectors,
+      aCollocations,
+      aMultiplePassages,
+      aIndirectResponses,
+      aAdvancedVocabulary,
     ],
   },
   {
