@@ -102,7 +102,7 @@ export const article: ArticleNode = {
         prompt: 'You can ___ your order online using the tracking number in this e-mail.',
         choices: ['track', 'stock', 'charge', 'exchange'],
         answerIndex: 0,
-        explanation: '注文番号を使ってオンラインで「追跡する」。track です。',
+        explanation: 'メールの追跡番号を使って、オンラインで注文を「追跡する」。track です。',
       },
     ],
   },

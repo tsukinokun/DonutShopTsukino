@@ -50,7 +50,7 @@ export const article: ArticleNode = {
       {
         type: 'term',
         term: 'reimburse',
-        reading: 'リインバース',
+        reading: 'リーインバース',
         description: '立て替えた経費を会社が払い戻すこと。Travel expenses will be reimbursed.（出張費は精算されます）。出張の文書でよく出る。',
       },
     ],

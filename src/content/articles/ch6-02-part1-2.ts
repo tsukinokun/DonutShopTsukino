@@ -51,7 +51,7 @@ export const article: ArticleNode = {
     examples: [
       { type: 'text', text: 'Part 1・Part 2 によく出る英文です。🔊 で聞きましょう。' },
       { type: 'example', en: 'Some boxes have been placed on the shelf.', ja: 'いくつかの箱が棚に置かれている。（Part 1）', speakable: true, speaker: 'tsukino' },
-      { type: 'example', en: 'A woman is putting on a jacket.', ja: '女性が上着を着ているところだ。（Part 1）', speakable: true, speaker: 'tsukino' },
+      { type: 'example', en: 'A woman is putting on a jacket.', ja: '女性が上着を着ようとしている（袖を通している）ところだ。（Part 1）', speakable: true, speaker: 'tsukino' },
       { type: 'example', en: 'When does the training session start? — Right after lunch.', ja: '研修はいつ始まりますか。— 昼食の直後です。（Part 2）', speakable: true, speaker: 'tsukino' },
       { type: 'example', en: 'Who is in charge of the event? — Ms. Lopez is.', ja: 'イベントの担当は誰ですか。— ロペスさんです。（Part 2）', speakable: true, speaker: 'tsukino' },
     ],

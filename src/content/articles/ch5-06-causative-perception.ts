@@ -41,7 +41,7 @@ export const article: ArticleNode = {
         type: 'term',
         term: '知覚動詞',
         reading: 'ちかくどうし',
-        description: 'see / watch / hear / feel など、見る・聞く・感じる動詞。see + 人 + 原形（〜するのを全部見る）、see + 人 + -ing（〜しているところを見る）。',
+        description: 'see / watch / hear / feel など、見る・聞く・感じる動詞。see + 人 + 原形（〜するのを最初から最後まで見る）、see + 人 + -ing（〜しているところを見る）。',
       },
     ],
     examples: [
