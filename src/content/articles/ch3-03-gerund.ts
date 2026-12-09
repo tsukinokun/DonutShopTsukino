@@ -40,9 +40,10 @@ export const article: ArticleNode = {
         type: 'table',
         headers: ['うしろの形', '動詞'],
         rows: [
-          ['-ing だけ', 'enjoy, finish, stop, mind, give up, practice'],
+          ['-ing だけ', 'enjoy, finish, mind, give up, practice'],
           ['to + 原形だけ', 'want, hope, decide, plan, need'],
           ['どちらも OK（意味ほぼ同じ）', 'like, love, start, begin'],
+          ['どちらも使えるが意味が変わる', 'stop（下の説明を参照）'],
         ],
       },
       {
@@ -73,7 +74,7 @@ export const article: ArticleNode = {
         items: [
           '動名詞は動詞の -ing 形で「〜すること」。',
           '主語・動詞の目的語・前置詞のあとに置ける。',
-          'enjoy / finish / stop などのあとは -ing、want / hope / decide のあとは to + 原形。',
+          'enjoy / finish / mind などのあとは -ing、want / hope / decide のあとは to + 原形。',
           'like / start などはどちらも使える。',
         ],
       },

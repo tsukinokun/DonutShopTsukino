@@ -31,7 +31,7 @@ export const article: ArticleNode = {
         headers: ['形', 'おもな使い方', '例'],
         rows: [
           ['will + 原形', 'その場で決めたこと・予想・約束', "I'll help you.（手伝いますよ）/ It will be sunny.（晴れるでしょう）"],
-          ['be going to + 原形', '前から決めていた予定・目の前の様子からの予想', "I'm going to visit Kyoto.（京都に行く予定）/ Look! It's going to rain."],
+          ['be going to + 原形', '前から決めていた予定・目の前の様子からの予想', "I'm going to visit Kyoto.（京都に行く予定）/ Look! It's going to rain.（あ、雨が降りそう）"],
           ['現在進行形', '準備のできた個人の予定', "I'm meeting Ken tomorrow.（明日ケンと会う）"],
           ['現在形', '時刻表・カレンダーで決まった予定', 'The train leaves at 9.（電車は9時に出る）'],
         ],
@@ -42,7 +42,7 @@ export const article: ArticleNode = {
         headers: ['形', '否定文', '疑問文'],
         rows: [
           ['will', "I won't (= will not) be late.", 'Will you come? — Yes, I will.'],
-          ['be going to', "She isn't going to buy it.", 'Are you going to join? — Yes, I am.'],
+          ['be going to', "She isn't going to buy it.", 'Are you going to join us? — Yes, I am.'],
         ],
       },
       {

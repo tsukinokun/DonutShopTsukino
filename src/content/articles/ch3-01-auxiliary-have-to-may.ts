@@ -71,7 +71,7 @@ export const article: ArticleNode = {
           'must / have to は「〜しなければならない」。he / she / it なら has to。',
           "mustn't は「してはいけない」、don't have to は「しなくてよい」。",
           'should は「〜したほうがいい」というアドバイス。',
-          'may は「〜してもよい」「〜かもしれない」。May I …? はていねいなお願い。',
+          'may は「〜してもよい」「〜かもしれない」。May I …? はていねいに許可を求める言い方。',
           '「〜しなければならなかった」は had to。',
         ],
       },

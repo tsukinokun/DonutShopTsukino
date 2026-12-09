@@ -34,8 +34,8 @@ export const article: ArticleNode = {
       {
         type: 'list',
         items: [
-          'うしろの文に主語や目的語が欠けている → 関係代名詞（which / that）。',
-          'うしろの文が完全な文（S + V + O がそろっている）→ 関係副詞（where / when）。',
+          'うしろの文に主語・目的語・前置詞の目的語が欠けている → 関係代名詞（which / that）。例：the shop which I went to',
+          'うしろの文が完全な文（その動詞に必要な主語・目的語などがそろっている）→ 関係副詞（where / when）。',
           '例：This is the shop which I visited.（visited の目的語が欠けている）',
           '例：This is the shop where I bought this.（I bought this で完全な文）',
         ],

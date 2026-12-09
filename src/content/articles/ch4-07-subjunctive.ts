@@ -110,7 +110,7 @@ export const article: ArticleNode = {
       },
       {
         id: 'q5',
-        prompt: '本当に起こるかもしれない予定を表す文はどれ？',
+        prompt: '本当に起こりうることを表す文はどれ？',
         choices: ["If it rains tomorrow, I'll stay home.", 'If I were rich, I would buy a house.', 'If I knew the answer, I would tell you.', 'If he were here, he would help us.'],
         answerIndex: 0,
         explanation: '明日雨が降るのは本当に起こりうることなので、ふつうの if（現在形 + will）。ほかの3つは事実とちがう想像（仮定法）です。',

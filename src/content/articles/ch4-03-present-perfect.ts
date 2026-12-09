@@ -59,7 +59,7 @@ export const article: ArticleNode = {
       { type: 'example', en: 'I have run this shop for ten years.', ja: '私はこの店を10年間営業しています。', speakable: true, speaker: 'tsukino' },
       { type: 'example', en: 'Have you ever tried a matcha donut?', ja: '抹茶ドーナツを食べたことはありますか。', speakable: true, speaker: 'tsukino' },
       { type: 'example', en: 'The bread has just come out of the oven.', ja: 'パンがちょうどオーブンから出てきたところです。', speakable: true, speaker: 'tsukino' },
-      { type: 'example', en: "We haven't decided the new menu yet.", ja: '新しいメニューはまだ決めていません。', speakable: true, speaker: 'tsukino' },
+      { type: 'example', en: "We haven't decided on the new menu yet.", ja: '新しいメニューはまだ決めていません。', speakable: true, speaker: 'tsukino' },
       { type: 'example', en: 'She has gone to the bank.', ja: '彼女は銀行に行っています（今ここにいません）。', speakable: true, speaker: 'tsukino' },
     ],
     quiz: [

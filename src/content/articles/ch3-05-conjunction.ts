@@ -13,7 +13,7 @@ export const article: ArticleNode = {
         type: 'passage',
         lines: [
           { speakerId: 'student', text: '「雨が降ったら、お店はひまになりますか？」って英語でどう言いますか？' },
-          { speakerId: 'tsukino', text: 'If it rains, is the shop quiet? となります。if は「もし〜なら」と2つの文をつなぐ言葉です。' },
+          { speakerId: 'tsukino', text: 'If it rains, will the shop be quiet? となります。if は「もし〜なら」と2つの文をつなぐ言葉です。' },
           { speakerId: 'student', text: 'つなぐ言葉はほかにもありますか？' },
           { speakerId: 'tsukino', text: 'たくさんあります。and / but のように対等につなぐものと、when / because のように「時」や「理由」をつけ足すものがあるんですよ。' },
         ],
@@ -52,7 +52,7 @@ export const article: ArticleNode = {
       {
         type: 'term',
         term: '時・条件の文では未来も現在形',
-        description: 'when や if のあとでは、未来のことでも現在形を使う。× If it will rain tomorrow → ○ If it rains tomorrow, I\'ll stay home.',
+        description: 'when や if のあとでは、未来のことでも現在形を使う。× If it will rain tomorrow → ○ If it rains tomorrow, I\'ll stay home.（ただし「〜かどうか」「いつ〜か」の意味で目的語になる if / when のあとは will を使う。I don\'t know if he will come.）',
       },
       {
         type: 'term',
@@ -77,7 +77,7 @@ export const article: ArticleNode = {
         items: [
           'and / but / or / so は対等につなぐ。',
           'when（時）・if（条件）・because（理由）・that（〜ということ）で情報をつけ足す。',
-          'when / if のあとは、未来のことでも現在形。',
+          '「〜なら」「〜するとき」の when / if のあとは、未来のことでも現在形。',
           '前に置くときはコンマで区切る。',
         ],
       },

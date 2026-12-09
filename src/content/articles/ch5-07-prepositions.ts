@@ -38,7 +38,7 @@ export const article: ArticleNode = {
           ['by / until', 'by は「期限（までに）」、until は「継続（までずっと）」', 'Submit it by Friday. / Wait until Friday.'],
           ['for / during', 'for は「期間の長さ」、during は「特定の期間の間に」', 'for three days / during the meeting'],
           ['in / within', 'in は「〜後に」、within は「〜以内に」', 'in two days / within two days'],
-          ['between / among', 'between は2つの間、among は3つ以上の中', 'between A and B / among the staff'],
+          ['between / among', 'between は2つの間、among は3つ以上の中（3つ以上でも1つ1つをはっきり区別するときは between も使う）', 'between A and B / among the staff'],
         ],
       },
       {
@@ -50,7 +50,7 @@ export const article: ArticleNode = {
     examples: [
       { type: 'text', text: '声に出して読んでみましょう。🔊 で発音が聞けます。' },
       { type: 'example', en: 'The conference starts at 10 a.m. on Monday.', ja: '会議は月曜の午前10時に始まる。', speakable: true, speaker: 'tsukino' },
-      { type: 'example', en: 'Please send the invoice by the end of the week.', ja: '週末までに請求書を送ってください。', speakable: true, speaker: 'tsukino' },
+      { type: 'example', en: 'Please send the invoice by the end of the week.', ja: '今週中に請求書を送ってください。', speakable: true, speaker: 'tsukino' },
       { type: 'example', en: 'The store will be closed until April 3.', ja: '店は4月3日まで休業します。', speakable: true, speaker: 'tsukino' },
       { type: 'example', en: 'No phones are allowed during the presentation.', ja: '発表の間、電話は禁止です。', speakable: true, speaker: 'tsukino' },
       { type: 'example', en: 'We will reply within 24 hours.', ja: '24時間以内にお返事します。', speakable: true, speaker: 'tsukino' },
@@ -96,10 +96,10 @@ export const article: ArticleNode = {
       },
       {
         id: 'q4',
-        prompt: 'The budget was divided ___ the three departments.',
+        prompt: 'The new manager is popular ___ the staff.',
         choices: ['between', 'among', 'at', 'until'],
         answerIndex: 1,
-        explanation: '3つ以上の中で分けるので among です。',
+        explanation: 'staff（スタッフという集団）の中で、なので among です。',
       },
       {
         id: 'q5',

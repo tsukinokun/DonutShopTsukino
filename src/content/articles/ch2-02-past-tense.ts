@@ -44,13 +44,13 @@ export const article: ArticleNode = {
           ['ふつうは -ed をつける', 'open → opened, clean → cleaned'],
           ['e で終わる語は -d だけ', 'like → liked, bake → baked'],
           ['「子音字 + y」は y を i にかえて -ed', 'study → studied, try → tried'],
-          ['「短い母音 + 子音」で終わる語は最後の文字を重ねる', 'stop → stopped, plan → planned'],
+          ['「アクセントのある短い母音 + 子音1つ」で終わる語は最後の文字を重ねる', 'stop → stopped, plan → planned（open → opened は重ねない）'],
         ],
       },
       {
         type: 'term',
         term: '主語で形が変わらない',
-        description: '一般動詞の過去形は、主語が I でも he でも同じ形。現在形の「三単現の -s」は過去形ではつかない。He opened the shop.',
+        description: '一般動詞の過去形は、主語が I でも he でも同じ形。現在形の「3人称単数の -s」は過去形ではつかない。He opened the shop.',
       },
       { type: 'heading', text: '否定文と疑問文', level: 2 },
       {

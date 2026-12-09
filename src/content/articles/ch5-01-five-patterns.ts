@@ -45,7 +45,7 @@ export const article: ArticleNode = {
         type: 'list',
         items: [
           '第2文型は「S = C」。The donut = sweet が成り立つ。',
-          '第4文型は「人に・物を」の2つの目的語。give / send / show / tell などが使う。',
+          '第4文型は「人に・物を」の2つの目的語。give / send / show / tell などがこの形をとる。',
           '第5文型は「O = C」。made us happy なら us = happy が成り立つ。',
           '場所や時を表す語（at the shop, yesterday など）は骨組みに入らない「おまけ（修飾語）」。',
         ],

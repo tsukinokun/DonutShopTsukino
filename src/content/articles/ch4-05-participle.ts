@@ -39,8 +39,8 @@ export const article: ArticleNode = {
         type: 'table',
         headers: ['ルール', '例'],
         rows: [
-          ['分詞1語だけ → 名詞の前', 'a running boy / fried eggs'],
-          ['分詞 + ほかの語（2語以上）→ 名詞のうしろ', 'the boy running in the park / eggs fried in butter'],
+          ['分詞だけ → 名詞の前', 'a running boy / fried eggs'],
+          ['分詞 + 目的語・場所などの語句 → 名詞のうしろ', 'the boy running in the park / eggs fried in butter（freshly baked のように副詞 + 分詞なら前に置ける）'],
         ],
       },
       {
@@ -65,7 +65,7 @@ export const article: ArticleNode = {
         type: 'summary',
         items: [
           '現在分詞（-ing）は「〜している」、過去分詞は「〜された」。',
-          '1語なら名詞の前、2語以上ならうしろから説明する。',
+          '分詞だけ（または副詞 + 分詞）なら名詞の前、語句がつくならうしろから説明する。',
           'boring（退屈させる）/ bored（退屈した）のように感情の分詞を使い分ける。',
         ],
       },

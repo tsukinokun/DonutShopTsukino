@@ -109,7 +109,7 @@ export const article: ArticleNode = {
       {
         id: 'q5',
         prompt: '「あなたは学生ですか」は？',
-        choices: ['You are a student?', 'Are you a student?', 'Is you a student?', 'Do you a student?'],
+        choices: ['Are a student you?', 'Are you a student?', 'Is you a student?', 'Do you a student?'],
         answerIndex: 1,
         explanation: '疑問文は Be動詞を主語の前に出します。you には are を使います。',
       },

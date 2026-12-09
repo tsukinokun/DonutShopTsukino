@@ -13,7 +13,7 @@ export const article: ArticleNode = {
         type: 'passage',
         lines: [
           { speakerId: 'student', text: 'Part 4 で、空港のアナウンスが聞き取れませんでした。' },
-          { speakerId: 'tsukino', text: '「便が遅れる」「搭乗口が変わる」はTOEICの定番ストーリーです。言葉を知っていれば、展開が予想できますよ。' },
+          { speakerId: 'tsukino', text: '「便が遅れる」「搭乗口が変わる」は TOEIC の定番ストーリーです。言葉を知っていれば、展開が予想できますよ。' },
           { speakerId: 'student', text: 'ストーリーが決まっているんですね！' },
           { speakerId: 'tsukino', text: 'そうなんです。出張・旅行の場面をまとめて覚えましょう。' },
         ],
@@ -51,7 +51,7 @@ export const article: ArticleNode = {
         type: 'term',
         term: 'reimburse',
         reading: 'リインバース',
-        description: '立て替えた経費を会社が払い戻すこと。Travel expenses will be reimbursed.（交通費は精算されます）。出張の文書でよく出る。',
+        description: '立て替えた経費を会社が払い戻すこと。Travel expenses will be reimbursed.（出張費は精算されます）。出張の文書でよく出る。',
       },
     ],
     examples: [

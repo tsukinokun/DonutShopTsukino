@@ -62,7 +62,7 @@ export const article: ArticleNode = {
           '過去完了は had + 過去分詞。過去のある時までの完了・経験・継続を表す。',
           '未来完了は will have + 過去分詞。未来のある時までに完了していることを表す。',
           'by next Friday / by the time などの「期限」の言葉がヒントになる。',
-          'by the time や when のあとでは、未来のことでも現在形を使う。',
+          'by the time や when が「時」を表すとき（〜するまでに・〜するとき）は、未来のことでも現在形を使う。',
         ],
       },
     ],

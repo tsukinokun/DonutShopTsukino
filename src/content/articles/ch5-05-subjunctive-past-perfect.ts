@@ -24,8 +24,8 @@ export const article: ArticleNode = {
         type: 'table',
         headers: ['種類', 'if の中', '主節', '意味'],
         rows: [
-          ['仮定法過去', '過去形（were）', 'would + 原形', '今〜なら、…するのに'],
-          ['仮定法過去完了', 'had + 過去分詞', 'would have + 過去分詞', 'あのとき〜だったら、…したのに'],
+          ['仮定法過去', '過去形（were）', 'would（could / might）+ 原形', '今〜なら、…するのに'],
+          ['仮定法過去完了', 'had + 過去分詞', 'would（could / might）have + 過去分詞', 'あのとき〜だったら、…したのに'],
         ],
       },
       { type: 'heading', text: 'I wish の2つの形', level: 2 },
@@ -40,7 +40,7 @@ export const article: ArticleNode = {
       {
         type: 'term',
         term: 'if の省略（倒置）',
-        description: 'If I had known → Had I known のように、if を消して had を前に出すことがある。かたい文章や TOEIC の Part5 で出る。',
+        description: 'If I had known → Had I known のように、if を消して had を前に出すことがある。かたい文章や TOEIC の Part 5 で出る。',
       },
     ],
     examples: [

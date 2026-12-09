@@ -25,6 +25,7 @@ export const article: ArticleNode = {
         headers: ['動詞', '形', 'ニュアンス'],
         rows: [
           ['make', 'make + 人 + 原形', '（強制的に）〜させる'],
+          ['make（受け身）', 'be made + to 原形', '〜させられる（受け身では to が復活。知覚動詞も be seen to 原形）'],
           ['let', 'let + 人 + 原形', '（許可して）〜させてあげる'],
           ['have', 'have + 人 + 原形', '（頼んで・仕事として）〜してもらう'],
           ['get', 'get + 人 + to 原形', '（説得して）〜してもらう'],

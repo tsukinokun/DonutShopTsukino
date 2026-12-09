@@ -70,7 +70,7 @@ export const article: ArticleNode = {
           '間接疑問文は「疑問詞 + 主語 + 動詞」の順。',
           'do / does / did は使わず、動詞を主語・時制に合わせる。',
           '疑問詞のない疑問は if / whether「〜かどうか」。',
-          'Could you tell me … ? はていねいにたずねる定番の形。',
+          'Could you tell me …? はていねいにたずねる定番の形。',
         ],
       },
     ],
@@ -100,7 +100,7 @@ export const article: ArticleNode = {
       },
       {
         id: 'q4',
-        prompt: "I'm not sure ___ he will come to the party.",
+        prompt: 'I wonder ___ he will come to the party.',
         choices: ['what', 'that', 'if', 'where'],
         answerIndex: 2,
         explanation: '「来るかどうか」は疑問詞のない疑問なので if（または whether）です。',

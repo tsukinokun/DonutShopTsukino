@@ -32,6 +32,11 @@ export const article: ArticleNode = {
           ['動詞', '-ize, -ify, -en', 'organize, simplify, widen'],
         ],
       },
+      {
+        type: 'term',
+        term: '語尾の例外（Part 5 のワナ）',
+        description: '-al でも名詞：proposal, approval, arrival, rental。-ive でも名詞：representative, alternative, initiative。-ly でも形容詞：friendly, timely, costly, likely。',
+      },
       { type: 'heading', text: '空所の位置で決まるパターン', level: 2 },
       {
         type: 'table',
@@ -40,7 +45,7 @@ export const article: ArticleNode = {
           ['冠詞（a / the）・所有格（our）のあと', '名詞', 'the ___ of the plan → decision'],
           ['冠詞と名詞の間', '形容詞', 'an ___ meeting → important'],
           ['be動詞のあと（補語）', '形容詞', 'The room is ___ → available'],
-          ['動詞の前後・文全体を説明', '副詞', 'The sales ___ increased → rapidly'],
+          ['動詞の前後・文全体を説明', '副詞', 'Sales ___ increased → rapidly'],
           ['主語のあと（動詞がない）', '動詞', 'The company ___ new staff → hires'],
         ],
       },

@@ -48,7 +48,7 @@ export const article: ArticleNode = {
       {
         type: 'term',
         term: 'due',
-        description: '「期限が来る」。The payment is due on May 31.（支払い期限は5月31日）。due to（〜のために）と区別する。',
+        description: '「期限が来る」。The payment is due on May 31.（支払い期限は5月31日）。due to（〜が原因で・〜のせいで）と区別する。',
       },
     ],
     examples: [
@@ -69,7 +69,7 @@ export const article: ArticleNode = {
           '請求・支払い：invoice（請求書）, due（期限の）, estimate（見積もり）, refund（返金）。',
           '会社のお金：budget（予算）, revenue（売上）, profit（利益）, expense（経費）。',
           'quarter は「四半期」。the third quarter（第3四半期）。',
-          'due（期限）と due to（〜のために）を区別する。',
+          'due（期限）と due to（〜が原因で）を区別する。',
         ],
       },
     ],
@@ -86,7 +86,7 @@ export const article: ArticleNode = {
       {
         id: 'q2',
         prompt: 'The rent payment is ___ on the first day of each month.',
-        choices: ['due', 'debt', 'done', 'dull'],
+        choices: ['due', 'debt', 'duty', 'dull'],
         answerIndex: 0,
         explanation: 'be due on で「〜が期限である」。',
       },

@@ -85,10 +85,10 @@ export const article: ArticleNode = {
       },
       {
         id: 'q2',
-        prompt: 'Customers can return ___ products within 30 days.',
-        choices: ['defective', 'delivered', 'discount', 'warranty'],
+        prompt: 'If an item is ___, customers can exchange it for a new one free of charge.',
+        choices: ['defective', 'popular', 'discount', 'warranty'],
         answerIndex: 0,
-        explanation: '返品できるのは「不良品の」商品。defective です。',
+        explanation: '無料で新品と交換できるのは「不良品の（defective）」とき。discount / warranty は名詞なので is のあとに置いても意味が通りません。',
       },
       {
         id: 'q3',
@@ -99,7 +99,7 @@ export const article: ArticleNode = {
       },
       {
         id: 'q4',
-        prompt: 'You can ___ your order online using the number in this e-mail.',
+        prompt: 'You can ___ your order online using the tracking number in this e-mail.',
         choices: ['track', 'stock', 'charge', 'exchange'],
         answerIndex: 0,
         explanation: '注文番号を使ってオンラインで「追跡する」。track です。',

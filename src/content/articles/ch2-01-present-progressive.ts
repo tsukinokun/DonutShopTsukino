@@ -42,7 +42,7 @@ export const article: ArticleNode = {
         rows: [
           ['ふつうは -ing をつける', 'bake → baking, eat → eating'],
           ['e で終わる語は e をとって -ing', 'make → making, come → coming'],
-          ['「短い母音 + 子音」で終わる語は最後の文字を重ねる', 'run → running, sit → sitting, shop → shopping'],
+          ['「アクセントのある短い母音 + 子音1つ」で終わる語は最後の文字を重ねる', 'run → running, sit → sitting（visit → visiting, open → opening は重ねない）'],
           ['ie で終わる語は ie を y にかえて -ing', 'lie → lying, die → dying'],
         ],
       },
@@ -105,14 +105,14 @@ export const article: ArticleNode = {
         prompt: 'run の -ing 形として正しいのは？',
         choices: ['runing', 'running', 'runeing', 'runnig'],
         answerIndex: 1,
-        explanation: '「短い母音 + 子音」で終わる run は n を重ねて running です。',
+        explanation: '「アクセントのある短い母音 + 子音1つ」で終わる run は n を重ねて running です。',
       },
       {
         id: 'q4',
         prompt: '「あなたは今テレビを見ていますか」として正しいのは？',
         choices: ['Do you watching TV now?', 'Are you watch TV now?', 'Are you watching TV now?', 'You are watching TV now?'],
         answerIndex: 2,
-        explanation: '進行形の疑問文は be動詞（Are）を主語の前に出し、動詞は -ing のままです。',
+        explanation: '進行形の疑問文は be動詞（Are）を主語の前に出し、動詞は -ing のままです。（会話では語尾を上げて You are …? と言うこともありますが、疑問文の基本の語順は Are you …? です）',
       },
       {
         id: 'q5',

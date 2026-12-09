@@ -48,7 +48,7 @@ export const article: ArticleNode = {
       {
         type: 'term',
         term: 'Can I …? と Could you …?',
-        description: 'Can I …? は「〜してもいいですか」。Could you …? は Can you …? よりていねいな依頼。お店では Could you … ? がよく使われる。',
+        description: 'Can I …? は「〜してもいいですか」。Could you …? は Can you …? よりていねいな依頼。お店では Could you …? がよく使われる。',
       },
     ],
     examples: [

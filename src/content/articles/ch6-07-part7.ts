@@ -52,7 +52,7 @@ export const article: ArticleNode = {
       { type: 'text', text: 'Part 7 のメールでよく見る英文です。🔊 で発音が聞けます。' },
       { type: 'example', en: 'I am writing to inform you of a change to your order.', ja: 'ご注文の変更についてお知らせするためにご連絡しています。', speakable: true, speaker: 'tsukino' },
       { type: 'example', en: 'The renovation is expected to be completed by the end of June.', ja: '改装は6月末までに終わる見込みです。', speakable: true, speaker: 'tsukino' },
-      { type: 'example', en: 'Please find the attached document for more details.', ja: '詳しくは添付の資料をご覧ください。', speakable: true, speaker: 'tsukino' },
+      { type: 'example', en: 'Please see the attached document for more details.', ja: '詳しくは添付の資料をご覧ください。', speakable: true, speaker: 'tsukino' },
       { type: 'example', en: 'Applicants should have at least three years of experience.', ja: '応募者は3年以上の経験が必要です。', speakable: true, speaker: 'tsukino' },
     ],
     quiz: [

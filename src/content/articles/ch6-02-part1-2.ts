@@ -26,7 +26,7 @@ export const article: ArticleNode = {
         items: [
           '音声が流れる前に写真を見て、「人の動作」「物の状態」「場所」を確かめておく。',
           '写っていない物や、していない動作を言う選択肢を消していく。',
-          '物の状態は受け身の進行形・完了形が多い：The chairs have been stacked.（いすが積み重ねられている）',
+          '物の状態は受け身の完了形（have been + 過去分詞）や受け身（are + 過去分詞）で表すことが多い：The chairs have been stacked.（いすが積み重ねられている）。人が写っていない写真で is being + 過去分詞 はほぼ不正解。',
           '人が「〜しているところ」（is putting on）と「身につけている状態」（is wearing）の違いに注意。',
         ],
       },
@@ -51,7 +51,7 @@ export const article: ArticleNode = {
     examples: [
       { type: 'text', text: 'Part 1・Part 2 によく出る英文です。🔊 で聞きましょう。' },
       { type: 'example', en: 'Some boxes have been placed on the shelf.', ja: 'いくつかの箱が棚に置かれている。（Part 1）', speakable: true, speaker: 'tsukino' },
-      { type: 'example', en: 'A woman is putting on a jacket.', ja: '女性が上着を着ようとしている。（Part 1）', speakable: true, speaker: 'tsukino' },
+      { type: 'example', en: 'A woman is putting on a jacket.', ja: '女性が上着を着ているところだ。（Part 1）', speakable: true, speaker: 'tsukino' },
       { type: 'example', en: 'When does the training session start? — Right after lunch.', ja: '研修はいつ始まりますか。— 昼食の直後です。（Part 2）', speakable: true, speaker: 'tsukino' },
       { type: 'example', en: 'Who is in charge of the event? — Ms. Lopez is.', ja: 'イベントの担当は誰ですか。— ロペスさんです。（Part 2）', speakable: true, speaker: 'tsukino' },
     ],
@@ -81,7 +81,7 @@ export const article: ArticleNode = {
       },
       {
         id: 'q2',
-        prompt: '「Did you make copies of the report?」へのワナになりやすい選択肢は？',
+        prompt: '「Did you make copies of the report?」への、似た音を使ったワナの選択肢は？',
         choices: ['Yes, they are on your desk.', "I'll do it right now.", "I'd like some coffee.", 'Ten copies, as you asked.'],
         answerIndex: 2,
         explanation: 'copies と音が似た coffee を使ったワナです。意味がつながりません。',
