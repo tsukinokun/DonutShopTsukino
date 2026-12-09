@@ -78,7 +78,7 @@ export const article: ArticleNode = {
       {
         id: 'q1',
         prompt: 'The marketing team will ___ a survey to learn about customer needs.',
-        choices: ['conduct', 'attend', 'reach', 'hold'],
+        choices: ['conduct', 'attend', 'reach', 'join'],
         answerIndex: 0,
         explanation: 'conduct a survey（調査を行う）が決まった組み合わせです。',
       },

@@ -13,7 +13,7 @@ export const article: ArticleNode = {
         type: 'passage',
         lines: [
           { speakerId: 'student', text: '来週、新しいドーナツを出すって本当ですか？' },
-          { speakerId: 'tsukino', text: '本当です！ We are going to sell a matcha donut next week. もう決めてあるので be going to を使いました。' },
+          { speakerId: 'tsukino', text: '本当です！ We are going to start selling matcha donuts next week. もう決めてあるので be going to を使いました。' },
           { speakerId: 'student', text: 'will とはどう違うんですか？' },
           { speakerId: 'tsukino', text: 'will は「その場で決めたこと」や「〜だろう」という予想によく使います。たとえば「じゃあ1個とっておきますね」なら I\'ll save one for you. です。' },
         ],
@@ -54,7 +54,7 @@ export const article: ArticleNode = {
     examples: [
       { type: 'text', text: '声に出して読んでみましょう。🔊 を押すと発音が聞けます。' },
       { type: 'example', en: "I'll save one for you.", ja: 'あなたの分を1個とっておきますね。', speakable: true, speaker: 'tsukino' },
-      { type: 'example', en: 'We are going to sell a matcha donut next week.', ja: '来週、抹茶ドーナツを売り出す予定です。', speakable: true, speaker: 'tsukino' },
+      { type: 'example', en: 'We are going to start selling matcha donuts next week.', ja: '来週、抹茶ドーナツを売り出す予定です。', speakable: true, speaker: 'tsukino' },
       { type: 'example', en: 'It will be cold tomorrow.', ja: '明日は寒くなるでしょう。', speakable: true, speaker: 'tsukino' },
       { type: 'example', en: "I won't forget your order.", ja: 'あなたの注文は忘れません。', speakable: true, speaker: 'tsukino' },
       { type: 'example', en: 'The shop opens at seven tomorrow.', ja: '明日、お店は7時に開きます。', speakable: true, speaker: 'tsukino' },

@@ -15,7 +15,7 @@ export const article: ArticleNode = {
           { speakerId: 'student', text: '1問にこだわって、最後の20問を塗り絵にしてしまいました…。' },
           { speakerId: 'tsukino', text: '730点を目指すなら、全問を解く必要はありません。難しい問題を「捨てる」と決めておくのも作戦です。' },
           { speakerId: 'student', text: '捨てちゃっていいんですか？' },
-          { speakerId: 'tsukino', text: 'はい。1問の重さは基本的にどれも同じと考えてよい。解ける問題に時間を回すほうが点は伸びますよ。' },
+          { speakerId: 'tsukino', text: 'はい。1問の重さは基本的にどれも同じと考えていいんです。解ける問題に時間を回すほうが点は伸びますよ。' },
         ],
       },
     ],
@@ -93,7 +93,7 @@ export const article: ArticleNode = {
           '問題数が減るから',
         ],
         answerIndex: 1,
-        explanation: 'どの問題も1問は同じ重さ。解ける問題を確実に取るほうが点が伸びます。',
+        explanation: '1問の重さは基本的にどれも同じ。解ける問題を確実に取るほうが点が伸びます。',
       },
       {
         id: 'q4',

@@ -45,7 +45,7 @@ export const article: ArticleNode = {
       { type: 'example', en: 'Congratulations on completing the course!', ja: '講座の修了、おめでとうございます！', speakable: true, speaker: 'tsukino' },
     ],
     quiz: [
-      { type: 'text', text: '最終試験です。10問すべて正解で金、5問以上で銀、1問以上で銅のドーナツがもらえます。' },
+      { type: 'text', text: '最終試験です。10問すべて正解で金、5問以上正解で銀、1問以上正解で銅のドーナツがもらえます。' },
     ],
     summary: [
       {

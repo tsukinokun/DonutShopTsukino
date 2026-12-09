@@ -41,8 +41,8 @@ export const article: ArticleNode = {
         headers: ['ルール', '例'],
         rows: [
           ['ふつうは -ing をつける', 'bake → baking, eat → eating'],
-          ['e で終わる語は e をとって -ing', 'make → making, come → coming'],
-          ['「アクセントのある短い母音 + 子音1つ」で終わる語は最後の文字を重ねる', 'run → running, sit → sitting（visit → visiting, open → opening は重ねない）'],
+          ['e で終わる語は e をとって -ing', 'make → making, come → coming（see → seeing のように ee で終わる語はそのまま）'],
+          ['「アクセントのある短い母音（母音字1つ）+ 子音字1つ」で終わる語は最後の文字を重ねる', 'run → running, sit → sitting（visit → visiting, open → opening, look → looking は重ねない）'],
           ['ie で終わる語は ie を y にかえて -ing', 'lie → lying, die → dying'],
         ],
       },
@@ -105,7 +105,7 @@ export const article: ArticleNode = {
         prompt: 'run の -ing 形として正しいのは？',
         choices: ['runing', 'running', 'runeing', 'runnig'],
         answerIndex: 1,
-        explanation: '「アクセントのある短い母音 + 子音1つ」で終わる run は n を重ねて running です。',
+        explanation: '「アクセントのある短い母音（母音字1つ）+ 子音字1つ」で終わる run は n を重ねて running です。',
       },
       {
         id: 'q4',

@@ -33,7 +33,7 @@ export const article: ArticleNode = {
           ['短い語：-er / -est', 'sweet → sweeter', 'sweetest'],
           ['e で終わる語：-r / -st', 'large → larger', 'largest'],
           ['子音字 + y：y を i にかえる', 'easy → easier', 'easiest'],
-          ['短い母音 + 子音：最後の文字を重ねる', 'big → bigger', 'biggest'],
+          ['短い母音（母音字1つ）+ 子音字1つ：最後の文字を重ねる', 'big → bigger', 'biggest'],
           ['長い語：more / most', 'popular → more popular', 'most popular'],
           ['不規則', 'good / well → better', 'best'],
           ['不規則', 'bad → worse', 'worst'],
