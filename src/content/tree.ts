@@ -48,6 +48,10 @@ import { article as aBusinessTravel } from './articles/ch7-03-business-travel';
 import { article as aHrRecruiting } from './articles/ch7-04-hr-recruiting';
 import { article as aFinanceAccounting } from './articles/ch7-05-finance-accounting';
 import { article as aShoppingStore } from './articles/ch7-06-shopping-store';
+import { article as aParaphrase } from './articles/ch8-01-paraphrase';
+import { article as aSpeedReading } from './articles/ch8-02-speed-reading';
+import { article as aTimeManagement } from './articles/ch8-03-time-management';
+import { article as aMiniMock730 } from './articles/ch8-04-mini-mock-730';
 
 // 講座の章立て（初心者 → TOEIC 990点）。
 // 章（category）の中に記事（article）を並べる。記事は1ファイル1記事で articles/ に置く。
@@ -162,8 +166,12 @@ export const contentTree: CategoryNode[] = [
     title: '730点への実戦',
     level: 'TOEIC 700〜730',
     description: '言い換え・速読・時間配分。本番で点を取り切るための仕上げです。',
-    children: [],
-    upcomingTopics: ['頻出の言い換え', '速読のコツ', '時間配分と捨て問', 'ミニ模試'],
+    children: [
+      aParaphrase,
+      aSpeedReading,
+      aTimeManagement,
+      aMiniMock730,
+    ],
   },
   {
     kind: 'category',

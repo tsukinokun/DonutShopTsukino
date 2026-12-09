@@ -234,6 +234,26 @@ export const rewards: RewardDef[] = [
     name: 'お店ドーナツ',
     description: '買い物・お店の確認テストで手に入る、まあるいドーナツ。',
   },
+  {
+    id: 'reward-paraphrase',
+    name: '言い換えドーナツ',
+    description: '頻出の言い換えの確認テストで手に入る、まあるいドーナツ。',
+  },
+  {
+    id: 'reward-speed-reading',
+    name: '速読のコツドーナツ',
+    description: '速読のコツの確認テストで手に入る、まあるいドーナツ。',
+  },
+  {
+    id: 'reward-time-management',
+    name: '時間配分ドーナツ',
+    description: '時間配分と捨て問の確認テストで手に入る、まあるいドーナツ。',
+  },
+  {
+    id: 'reward-mini-mock-730',
+    name: '730点ドーナツ',
+    description: 'ミニ模試730の確認テストで手に入る、まあるいドーナツ。',
+  },
 ];
 
 export function getReward(id: string): RewardDef | undefined {
