@@ -20,7 +20,7 @@ export const HomePage = () => {
         <LogoHero />
 
         <div className="welcome">
-          <p className="welcome__catch">英語ゼロから TOEIC 730点まで</p>
+          <p className="welcome__catch">英語ゼロから TOEIC 990点まで</p>
           <div className="welcome__greeting">
             <CharacterAvatar className="welcome__avatar" character={characters.tsukino} />
             <div className="welcome__bubble">

@@ -14,9 +14,8 @@
 .roadmap__steps {
   list-style: none;
   display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
+  grid-template-columns: repeat(5, minmax(0, 1fr));
   gap: 12px;
-  counter-reset: none;
 }
 
 .roadmap__link {
@@ -88,6 +87,12 @@
 .roadmap__step--soon .roadmap__count {
   background: #f1eef3;
   color: var(--text);
+}
+
+@media (max-width: 1000px) {
+  .roadmap__steps {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
 }
 
 @media (max-width: 860px) {

@@ -85,6 +85,8 @@ export const ArticlePage = () => {
               {blocks.length > 0 && <BlockRenderer blocks={blocks} />}
               {key === 'quiz' && (
                 <Quiz
+                  // 記事が変わったら回答状態をリセットする（同じページ部品が使い回されるため）
+                  key={article.slug}
                   quiz={article.quiz}
                   rewardId={article.rewardId}
                   next={next ? { slug: next.slug, title: next.title } : undefined}

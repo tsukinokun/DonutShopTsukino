@@ -28,8 +28,15 @@ import { article as presentPerfectProgressive } from './articles/ch4-04-present-
 import { article as participle } from './articles/ch4-05-participle';
 import { article as relativePronoun } from './articles/ch4-06-relative-pronoun';
 import { article as subjunctive } from './articles/ch4-07-subjunctive';
+import { article as aFivePatterns } from './articles/ch5-01-five-patterns';
+import { article as aPerfectTenses } from './articles/ch5-02-perfect-tenses';
+import { article as aRelativeAdverb } from './articles/ch5-03-relative-adverb';
+import { article as aParticipialConstruction } from './articles/ch5-04-participial-construction';
+import { article as aSubjunctivePastPerfect } from './articles/ch5-05-subjunctive-past-perfect';
+import { article as aCausativePerception } from './articles/ch5-06-causative-perception';
+import { article as aPrepositions } from './articles/ch5-07-prepositions';
 
-// 講座の章立て（初心者 → TOEIC 730点）。
+// 講座の章立て（初心者 → TOEIC 990点）。
 // 章（category）の中に記事（article）を並べる。記事は1ファイル1記事で articles/ に置く。
 // 記事のない章は upcomingTopics を「準備中」として表示する。
 export const contentTree: CategoryNode[] = [
@@ -89,15 +96,14 @@ export const contentTree: CategoryNode[] = [
     title: '高校英文法',
     level: '英検準2〜2級 / TOEIC 500',
     description: 'TOEIC の英文を読むのに必要な、高校レベルの文法を固めます。',
-    children: [],
-    upcomingTopics: [
-      '5文型',
-      '過去完了・未来完了',
-      '関係副詞・what',
-      '分詞構文',
-      '仮定法過去完了・I wish',
-      '使役動詞・知覚動詞',
-      '前置詞の使い分け',
+    children: [
+      aFivePatterns,
+      aPerfectTenses,
+      aRelativeAdverb,
+      aParticipialConstruction,
+      aSubjunctivePastPerfect,
+      aCausativePerception,
+      aPrepositions,
     ],
   },
   {
@@ -147,5 +153,41 @@ export const contentTree: CategoryNode[] = [
     description: '言い換え・速読・時間配分。本番で点を取り切るための仕上げです。',
     children: [],
     upcomingTopics: ['頻出の言い換え', '速読のコツ', '時間配分と捨て問', 'ミニ模試'],
+  },
+  {
+    kind: 'category',
+    id: 'ch9',
+    number: 9,
+    emoji: '🚀',
+    title: '860点への応用',
+    level: 'TOEIC 730〜860',
+    description: '上級の文法・語彙と、ワナの多い問題への対策で、860点の壁を越えます。',
+    children: [],
+    upcomingTopics: [
+      '倒置・強調構文',
+      'although / despite / however の見分け',
+      'コロケーション',
+      'Part7 複数文書問題',
+      'Part2 間接応答のワナ',
+      '上級語彙',
+    ],
+  },
+  {
+    kind: 'category',
+    id: 'ch10',
+    number: 10,
+    emoji: '👑',
+    title: '990点の頂へ',
+    level: 'TOEIC 860〜990',
+    description: '1問も落とさないための細かな文法と語感、満点を取り切る時間の使い方を身につけます。',
+    children: [],
+    upcomingTopics: [
+      '省略・代用',
+      '数の一致と可算・不可算',
+      '句動詞・イディオム',
+      '類義語のニュアンス',
+      '満点の時間戦略',
+      'ミニ模試990',
+    ],
   },
 ];

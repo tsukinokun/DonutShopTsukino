@@ -9,7 +9,7 @@ export const Roadmap = () => {
       <h2 id="roadmap-title" className="section-title">
         学習ロードマップ
       </h2>
-      <p className="roadmap__lead">英語ゼロから TOEIC 730点まで、8つの章で一歩ずつ進みます。</p>
+      <p className="roadmap__lead">英語ゼロから TOEIC 990点まで、10の章で一歩ずつ進みます。</p>
       <ol className="roadmap__steps">
         {chapters.map((chapter) => {
           const count = articlesInChapter(chapter.id).length;

@@ -134,6 +134,41 @@ export const rewards: RewardDef[] = [
     name: '仮定法ドーナツ',
     description: '仮定法の確認テストで手に入る、まあるいドーナツ。',
   },
+  {
+    id: 'reward-five-patterns',
+    name: '5文型ドーナツ',
+    description: '5文型の確認テストで手に入る、まあるいドーナツ。',
+  },
+  {
+    id: 'reward-perfect-tenses',
+    name: '過去完了・未来完了ドーナツ',
+    description: '過去完了・未来完了の確認テストで手に入る、まあるいドーナツ。',
+  },
+  {
+    id: 'reward-relative-adverb',
+    name: '関係副詞・whatドーナツ',
+    description: '関係副詞・whatの確認テストで手に入る、まあるいドーナツ。',
+  },
+  {
+    id: 'reward-participial-construction',
+    name: '分詞構文ドーナツ',
+    description: '分詞構文の確認テストで手に入る、まあるいドーナツ。',
+  },
+  {
+    id: 'reward-subjunctive-past-perfect',
+    name: '仮定法過去完了・I wishドーナツ',
+    description: '仮定法過去完了・I wishの確認テストで手に入る、まあるいドーナツ。',
+  },
+  {
+    id: 'reward-causative-perception',
+    name: '使役動詞・知覚動詞ドーナツ',
+    description: '使役動詞・知覚動詞の確認テストで手に入る、まあるいドーナツ。',
+  },
+  {
+    id: 'reward-prepositions',
+    name: '前置詞の使い分けドーナツ',
+    description: '前置詞の使い分けの確認テストで手に入る、まあるいドーナツ。',
+  },
 ];
 
 export function getReward(id: string): RewardDef | undefined {
