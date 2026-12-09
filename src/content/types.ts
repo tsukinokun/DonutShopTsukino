@@ -7,6 +7,14 @@ export interface CategoryNode {
   title: string; // 例: 「文型」
   description?: string;
   children: ContentNode[];
+  /** 章番号（トップレベルの章だけに付ける） */
+  number?: number;
+  /** レベルの目安（例: 「中1 / 英検5級」） */
+  level?: string;
+  /** 章の絵文字（ロードマップ・図鑑の見出しに使う） */
+  emoji?: string;
+  /** 記事がまだない章で「準備中」として見せる予定トピック */
+  upcomingTopics?: string[];
 }
 
 export interface ArticleNode {
@@ -37,7 +45,9 @@ export type Block =
   | { type: 'cards'; cards: { label: string; title: string; note: string }[] }
   | { type: 'table'; headers: string[]; rows: string[][] }
   | { type: 'example'; en: string; ja?: string; speakable?: boolean; speaker?: string } // 音声読み上げ対象
-  | { type: 'passage'; lines: { speakerId: string; text: string }[] }; // 会話
+  | { type: 'passage'; lines: { speakerId: string; text: string }[] } // 会話（先生と生徒の吹き出し）
+  | { type: 'term'; term: string; reading?: string; description: string } // 用語ボックス
+  | { type: 'summary'; items: string[] }; // まとめボックス
 
 // ---- 確認テスト ----
 export interface Quiz {
@@ -56,7 +66,8 @@ export interface QuizQuestion {
 export interface Character {
   id: string;
   name: string;
-  avatar: string; // import した画像URL
+  avatar?: string; // import した画像URL
+  emoji?: string; // 画像がないときに丸の中に出す絵文字
   side?: 'left' | 'right';
 }
 
@@ -66,7 +77,6 @@ export type RewardRank = 'gold' | 'silver' | 'bronze';
 export interface RewardDef {
   id: string; // rewardId と対応
   name: string;
-  icon: string; // ドーナツ画像など
   description?: string;
 }
 

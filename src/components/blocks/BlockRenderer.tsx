@@ -71,6 +71,28 @@ export const BlockRenderer = ({ blocks }: BlockRendererProps) => {
             );
           case 'passage':
             return <PassageBlock lines={block.lines} key={index} />;
+          case 'term':
+            return (
+              <dl className="block-term" key={index}>
+                <dt className="block-term__head">
+                  <span className="block-term__tag">用語</span>
+                  <span className="block-term__word">{block.term}</span>
+                  {block.reading && <span className="block-term__reading">{block.reading}</span>}
+                </dt>
+                <dd className="block-term__desc">{block.description}</dd>
+              </dl>
+            );
+          case 'summary':
+            return (
+              <div className="block-summary" key={index}>
+                <p className="block-summary__title">この記事のまとめ</p>
+                <ul className="block-summary__list">
+                  {block.items.map((item, i) => (
+                    <li key={i}>{item}</li>
+                  ))}
+                </ul>
+              </div>
+            );
           default:
             return null;
         }

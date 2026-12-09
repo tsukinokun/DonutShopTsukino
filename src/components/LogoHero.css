@@ -1,5 +1,5 @@
 .logo-ellipse {
-  padding: 52px;
+  padding: clamp(28px, 6vw, 44px);
   border-radius: 50%;
   background-color: rgba(255, 255, 255, 0.6);
   backdrop-filter: blur(10px);
@@ -10,7 +10,7 @@
 }
 
 .logo-mark {
-  max-width: 460px;
+  max-width: 340px;
   width: 86%;
   animation: logo-fade-in 900ms ease-out both;
   animation-delay: 120ms;

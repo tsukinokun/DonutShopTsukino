@@ -270,3 +270,80 @@
     max-width: calc(100% - 84px);
   }
 }
+
+/* ---- term（用語ボックス） ---- */
+.block-term {
+  margin: 0;
+  padding: 14px 18px;
+  border-radius: 16px;
+  border-left: 5px solid #ff9db7;
+  background: #fff6f9;
+}
+
+.block-term__head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 4px 10px;
+}
+
+.block-term__tag {
+  font-size: 11px;
+  font-weight: 700;
+  padding: 1px 8px;
+  border-radius: 999px;
+  background: #ff9db7;
+  color: #fff;
+}
+
+.block-term__word {
+  font-size: 18px;
+  font-weight: 700;
+  color: var(--text-h);
+}
+
+.block-term__reading {
+  font-size: 13px;
+  color: var(--text);
+}
+
+.block-term__desc {
+  margin: 6px 0 0;
+  line-height: 1.8;
+  color: var(--text-h);
+}
+
+/* ---- summary（まとめボックス） ---- */
+.block-summary {
+  padding: 16px 20px;
+  border-radius: 18px;
+  border: 2px solid var(--accent-border);
+  background: var(--accent-bg);
+}
+
+.block-summary__title {
+  font-weight: 700;
+  color: var(--accent);
+  margin-bottom: 8px;
+}
+
+.block-summary__list {
+  padding-left: 1.2em;
+  line-height: 1.9;
+  color: var(--text-h);
+}
+
+/* ---- 絵文字アバター（画像がないキャラクター） ---- */
+.character-avatar--emoji {
+  display: inline-grid;
+  place-items: center;
+  transform: none !important;
+}
+
+.passage-line__avatar.character-avatar--emoji {
+  font-size: 44px;
+}
+
+.block-example__avatar.character-avatar--emoji {
+  font-size: 28px;
+}

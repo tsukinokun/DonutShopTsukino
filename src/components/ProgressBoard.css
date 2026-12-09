@@ -1,0 +1,93 @@
+.progress-board {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding: 16px 18px;
+  border-radius: 20px;
+  background: rgba(255, 255, 255, 0.8);
+  border: 1px solid rgba(255, 255, 255, 0.9);
+  box-shadow: var(--shadow);
+}
+
+.progress-board__stats {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  text-align: center;
+}
+
+.progress-board__stat + .progress-board__stat {
+  border-left: 1px solid var(--pink-line);
+}
+
+.progress-board__label {
+  font-size: 12px;
+  color: var(--text);
+}
+
+.progress-board__value {
+  margin-top: 2px;
+  font-size: 26px;
+  font-weight: 700;
+  color: var(--text-h);
+  line-height: 1.2;
+}
+
+.progress-board__value--ranks {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 4px 8px;
+  font-size: 15px;
+  padding-top: 6px;
+}
+
+.progress-board__unit {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--text);
+  margin-left: 2px;
+}
+
+.progress-board__rank {
+  white-space: nowrap;
+}
+
+.progress-board__rank--gold {
+  color: #b8860b;
+}
+
+.progress-board__rank--silver {
+  color: #7a8290;
+}
+
+.progress-board__rank--bronze {
+  color: #a0623a;
+}
+
+.progress-board__bar {
+  height: 10px;
+  border-radius: 999px;
+  background: #f6e6ec;
+  overflow: hidden;
+}
+
+.progress-board__bar-fill {
+  display: block;
+  height: 100%;
+  border-radius: inherit;
+  background: linear-gradient(90deg, #ff9db7, #c38bff);
+  transition: width 400ms ease;
+}
+
+@media (max-width: 480px) {
+  .progress-board__value {
+    font-size: 22px;
+  }
+
+  .progress-board__value--ranks {
+    font-size: 13px;
+    flex-direction: column;
+    gap: 0;
+    padding-top: 2px;
+  }
+}

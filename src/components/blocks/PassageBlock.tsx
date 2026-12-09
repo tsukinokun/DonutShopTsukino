@@ -1,3 +1,4 @@
+import { CharacterAvatar } from '../CharacterAvatar';
 import { getCharacter } from '../../content/characters';
 
 interface PassageBlockProps {
@@ -13,7 +14,7 @@ export const PassageBlock = ({ lines }: PassageBlockProps) => {
         return (
           <div className={`passage-line passage-line--${side}`} key={index}>
             {character && (
-              <img className="passage-line__avatar" src={character.avatar} alt={character.name} />
+              <CharacterAvatar className="passage-line__avatar" character={character} />
             )}
             <div className="passage-line__body">
               <p className="passage-line__name">{character?.name ?? line.speakerId}</p>

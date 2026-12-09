@@ -1,5 +1,5 @@
 import './LogoHero.css';
-import logoImage from '../assets/images/logo.png';
+import logoImage from '../assets/images/logo.webp';
 
 export const LogoHero = () => {
   return (

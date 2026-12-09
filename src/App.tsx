@@ -3,7 +3,9 @@ import { Routes, Route, Navigate } from 'react-router-dom';
 
 import './App.css';
 import { Header } from './components/Header';
-import bgImage from './assets/images/background.png';
+import { Footer } from './components/Footer';
+import { ScrollToTop } from './components/ScrollToTop';
+import bgImage from './assets/images/background.webp';
 import { HomePage } from './pages/HomePage';
 import { ArticlePage } from './pages/ArticlePage';
 import { CollectionPage } from './pages/CollectionPage';
@@ -15,6 +17,7 @@ function App() {
 
   return (
     <div className="app-shell" style={appStyle}>
+      <ScrollToTop />
       <Header />
       <main className="app-main">
         <Routes>
@@ -24,6 +27,7 @@ function App() {
           <Route path="*" element={<Navigate to="/" replace />} />
         </Routes>
       </main>
+      <Footer />
     </div>
   );
 }

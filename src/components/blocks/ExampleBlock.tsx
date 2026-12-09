@@ -1,3 +1,4 @@
+import { CharacterAvatar } from '../CharacterAvatar';
 import { isSpeechSupported, speak } from '../../lib/speech';
 import { getCharacter } from '../../content/characters';
 
@@ -16,7 +17,7 @@ export const ExampleBlock = ({ en, ja, speakable, speaker }: ExampleBlockProps) 
   return (
     <div className="block-example">
       {character && (
-        <img className="block-example__avatar" src={character.avatar} alt={character.name} />
+        <CharacterAvatar className="block-example__avatar" character={character} />
       )}
       <div className="block-example__text">
         {character && <p className="block-example__name">{character.name}</p>}

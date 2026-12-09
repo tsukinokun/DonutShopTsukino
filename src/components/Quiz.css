@@ -195,3 +195,28 @@
     grid-template-columns: 1fr;
   }
 }
+
+.quiz__actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px;
+}
+
+.quiz__next {
+  display: inline-flex;
+  align-items: center;
+  padding: 14px 24px;
+  border-radius: 999px;
+  background: linear-gradient(90deg, #ff8fb1, #b77bff);
+  color: #fff;
+  font-weight: 700;
+  text-decoration: none;
+  box-shadow: var(--shadow);
+  transition: transform 160ms ease;
+}
+
+.quiz__next:hover,
+.quiz__next:focus-visible {
+  transform: translateY(-2px);
+}

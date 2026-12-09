@@ -1,4 +1,5 @@
 import { useState } from 'react';
+import { Link } from 'react-router-dom';
 import type { Quiz as QuizType, RewardRank } from '../content/types';
 import { awardRank, rankFromScore } from '../lib/collectionStore';
 import { getReward, RANK_LABEL } from '../content/rewards';
@@ -7,9 +8,11 @@ import './Quiz.css';
 interface QuizProps {
   quiz: QuizType;
   rewardId: string;
+  /** 採点後に「次の記事へ」を出すための、学習順で次の記事 */
+  next?: { slug: string; title: string };
 }
 
-export const Quiz = ({ quiz, rewardId }: QuizProps) => {
+export const Quiz = ({ quiz, rewardId, next }: QuizProps) => {
   const questions = quiz.questions;
   const [answers, setAnswers] = useState<Record<string, number>>({});
   const [submitted, setSubmitted] = useState(false);
@@ -109,9 +112,16 @@ export const Quiz = ({ quiz, rewardId }: QuizProps) => {
               今回は獲得なし。もう一度チャレンジしてみよう。
             </p>
           )}
-          <button type="button" className="quiz__retry" onClick={handleRetry}>
-            もう一度挑戦する
-          </button>
+          <div className="quiz__actions">
+            {awarded && next && (
+              <Link className="quiz__next" to={`/articles/${next.slug}`}>
+                次の記事へ：{next.title} ▶
+              </Link>
+            )}
+            <button type="button" className="quiz__retry" onClick={handleRetry}>
+              もう一度挑戦する
+            </button>
+          </div>
         </div>
       )}
     </div>

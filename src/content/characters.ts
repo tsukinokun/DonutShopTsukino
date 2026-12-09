@@ -1,8 +1,8 @@
 import type { Character } from './types';
-import logo from '../assets/images/logo.png';
-import tsukinoIcon from '../assets/images/chataIcons/TsukinoIcon.png';
+import tsukinoIcon from '../assets/images/chataIcons/TsukinoIcon.webp';
 
-// 会話に登場するキャラクター。アバターは未定のため既定で logo.png を仮アバターに使用。
+// 会話（passage ブロック）と例文に登場するキャラクター。
+// 画像がないキャラクターは emoji を丸アイコンとして表示する。
 export const characters: Record<string, Character> = {
   tsukino: {
     id: 'tsukino',
@@ -10,10 +10,16 @@ export const characters: Record<string, Character> = {
     avatar: tsukinoIcon,
     side: 'left',
   },
+  student: {
+    id: 'student',
+    name: 'せいと',
+    emoji: '🧑‍🎓',
+    side: 'right',
+  },
   guest: {
     id: 'guest',
     name: 'おきゃくさん',
-    avatar: logo,
+    emoji: '🙋',
     side: 'right',
   },
 };
