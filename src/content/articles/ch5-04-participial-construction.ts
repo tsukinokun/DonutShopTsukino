@@ -78,7 +78,7 @@ export const article: ArticleNode = {
         prompt: '___ in 1990, the company now has offices in ten countries.',
         choices: ['Found', 'Founding', 'Founded', 'To found'],
         answerIndex: 2,
-        explanation: '会社は「設立された」側なので過去分詞 Founded（＝Because it was founded …）です。',
+        explanation: '会社は「設立された」側なので過去分詞 Founded（＝It was founded in 1990, and …）です。',
       },
       {
         id: 'q2',
