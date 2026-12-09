@@ -42,6 +42,12 @@ import { article as aPart5WordForm } from './articles/ch6-04-part5-word-form';
 import { article as aPart5Vocabulary } from './articles/ch6-05-part5-vocabulary';
 import { article as aPart6 } from './articles/ch6-06-part6';
 import { article as aPart7 } from './articles/ch6-07-part7';
+import { article as aOfficeMeeting } from './articles/ch7-01-office-meeting';
+import { article as aEmailPhone } from './articles/ch7-02-email-phone';
+import { article as aBusinessTravel } from './articles/ch7-03-business-travel';
+import { article as aHrRecruiting } from './articles/ch7-04-hr-recruiting';
+import { article as aFinanceAccounting } from './articles/ch7-05-finance-accounting';
+import { article as aShoppingStore } from './articles/ch7-06-shopping-store';
 
 // 講座の章立て（初心者 → TOEIC 990点）。
 // 章（category）の中に記事（article）を並べる。記事は1ファイル1記事で articles/ に置く。
@@ -139,14 +145,13 @@ export const contentTree: CategoryNode[] = [
     title: 'ビジネス英語の語彙',
     level: 'TOEIC 600〜700',
     description: 'TOEIC によく出る職場や生活の場面ごとに、ことばと言い回しを覚えます。',
-    children: [],
-    upcomingTopics: [
-      'オフィス・会議',
-      'メール・電話',
-      '出張・旅行',
-      '人事・採用',
-      'お金・経理',
-      '買い物・お店',
+    children: [
+      aOfficeMeeting,
+      aEmailPhone,
+      aBusinessTravel,
+      aHrRecruiting,
+      aFinanceAccounting,
+      aShoppingStore,
     ],
   },
   {

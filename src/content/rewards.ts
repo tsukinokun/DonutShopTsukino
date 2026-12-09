@@ -204,6 +204,36 @@ export const rewards: RewardDef[] = [
     name: '長文ドーナツ',
     description: 'Part7 の読み方の確認テストで手に入る、まあるいドーナツ。',
   },
+  {
+    id: 'reward-office-meeting',
+    name: '会議ドーナツ',
+    description: 'オフィス・会議の確認テストで手に入る、まあるいドーナツ。',
+  },
+  {
+    id: 'reward-email-phone',
+    name: 'メールドーナツ',
+    description: 'メール・電話の確認テストで手に入る、まあるいドーナツ。',
+  },
+  {
+    id: 'reward-business-travel',
+    name: '出張ドーナツ',
+    description: '出張・旅行の確認テストで手に入る、まあるいドーナツ。',
+  },
+  {
+    id: 'reward-hr-recruiting',
+    name: '採用ドーナツ',
+    description: '人事・採用の確認テストで手に入る、まあるいドーナツ。',
+  },
+  {
+    id: 'reward-finance-accounting',
+    name: '経理ドーナツ',
+    description: 'お金・経理の確認テストで手に入る、まあるいドーナツ。',
+  },
+  {
+    id: 'reward-shopping-store',
+    name: 'お店ドーナツ',
+    description: '買い物・お店の確認テストで手に入る、まあるいドーナツ。',
+  },
 ];
 
 export function getReward(id: string): RewardDef | undefined {
