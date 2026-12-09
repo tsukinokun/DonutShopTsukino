@@ -35,6 +35,13 @@ import { article as aParticipialConstruction } from './articles/ch5-04-participi
 import { article as aSubjunctivePastPerfect } from './articles/ch5-05-subjunctive-past-perfect';
 import { article as aCausativePerception } from './articles/ch5-06-causative-perception';
 import { article as aPrepositions } from './articles/ch5-07-prepositions';
+import { article as aToeicOverview } from './articles/ch6-01-toeic-overview';
+import { article as aPart12 } from './articles/ch6-02-part1-2';
+import { article as aPart34 } from './articles/ch6-03-part3-4';
+import { article as aPart5WordForm } from './articles/ch6-04-part5-word-form';
+import { article as aPart5Vocabulary } from './articles/ch6-05-part5-vocabulary';
+import { article as aPart6 } from './articles/ch6-06-part6';
+import { article as aPart7 } from './articles/ch6-07-part7';
 
 // 講座の章立て（初心者 → TOEIC 990点）。
 // 章（category）の中に記事（article）を並べる。記事は1ファイル1記事で articles/ に置く。
@@ -114,15 +121,14 @@ export const contentTree: CategoryNode[] = [
     title: 'TOEICを知る',
     level: 'TOEIC 500〜600',
     description: '試験の形と、パートごとの解き方を知って、実力をそのまま点数にします。',
-    children: [],
-    upcomingTopics: [
-      '試験の形式と時間配分',
-      'Part1〜2 のコツ',
-      'Part3〜4 の先読み',
-      'Part5 品詞問題',
-      'Part5 語彙問題',
-      'Part6 の解き方',
-      'Part7 の読み方',
+    children: [
+      aToeicOverview,
+      aPart12,
+      aPart34,
+      aPart5WordForm,
+      aPart5Vocabulary,
+      aPart6,
+      aPart7,
     ],
   },
   {

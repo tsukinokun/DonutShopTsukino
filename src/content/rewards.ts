@@ -141,12 +141,12 @@ export const rewards: RewardDef[] = [
   },
   {
     id: 'reward-perfect-tenses',
-    name: '過去完了・未来完了ドーナツ',
+    name: '完了形ドーナツ',
     description: '過去完了・未来完了の確認テストで手に入る、まあるいドーナツ。',
   },
   {
     id: 'reward-relative-adverb',
-    name: '関係副詞・whatドーナツ',
+    name: '関係副詞ドーナツ',
     description: '関係副詞・whatの確認テストで手に入る、まあるいドーナツ。',
   },
   {
@@ -156,18 +156,53 @@ export const rewards: RewardDef[] = [
   },
   {
     id: 'reward-subjunctive-past-perfect',
-    name: '仮定法過去完了・I wishドーナツ',
+    name: 'I wishドーナツ',
     description: '仮定法過去完了・I wishの確認テストで手に入る、まあるいドーナツ。',
   },
   {
     id: 'reward-causative-perception',
-    name: '使役動詞・知覚動詞ドーナツ',
+    name: '使役ドーナツ',
     description: '使役動詞・知覚動詞の確認テストで手に入る、まあるいドーナツ。',
   },
   {
     id: 'reward-prepositions',
-    name: '前置詞の使い分けドーナツ',
+    name: '前置詞ドーナツ',
     description: '前置詞の使い分けの確認テストで手に入る、まあるいドーナツ。',
+  },
+  {
+    id: 'reward-toeic-overview',
+    name: 'TOEICはじめてドーナツ',
+    description: '試験の形式と時間配分の確認テストで手に入る、まあるいドーナツ。',
+  },
+  {
+    id: 'reward-part1-2',
+    name: '写真と応答ドーナツ',
+    description: 'Part1〜2 のコツの確認テストで手に入る、まあるいドーナツ。',
+  },
+  {
+    id: 'reward-part3-4',
+    name: '先読みドーナツ',
+    description: 'Part3〜4 の先読みの確認テストで手に入る、まあるいドーナツ。',
+  },
+  {
+    id: 'reward-part5-word-form',
+    name: '品詞ドーナツ',
+    description: 'Part5 品詞問題の確認テストで手に入る、まあるいドーナツ。',
+  },
+  {
+    id: 'reward-part5-vocabulary',
+    name: '語彙ドーナツ',
+    description: 'Part5 語彙問題の確認テストで手に入る、まあるいドーナツ。',
+  },
+  {
+    id: 'reward-part6',
+    name: '文脈ドーナツ',
+    description: 'Part6 の解き方の確認テストで手に入る、まあるいドーナツ。',
+  },
+  {
+    id: 'reward-part7',
+    name: '長文ドーナツ',
+    description: 'Part7 の読み方の確認テストで手に入る、まあるいドーナツ。',
   },
 ];
 
