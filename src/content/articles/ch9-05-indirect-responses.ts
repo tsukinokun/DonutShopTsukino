@@ -44,7 +44,7 @@ export const article: ArticleNode = {
       {
         type: 'term',
         term: '消去法',
-        description: '間接応答は「正解らしく聞こえない」ので、明らかにおかしい2つを消してから残りを比べるとミスが減る。',
+        description: '間接応答は「正解らしく聞こえない」ので、明らかにおかしい選択肢を先に消し、残ったものが会話として成り立つかを確かめるとミスが減る。',
       },
     ],
     examples: [
